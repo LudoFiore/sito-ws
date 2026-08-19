@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
 <!-- Titolo: parola chiave prima, marchio in coda. 58 caratteri. -->
-<title>La sua attività su internet, ci pensiamo noi | Wesite Ticino</title>
-<meta name="description" content="La sua attività su internet, ci pensiamo noi: sito, scheda Google, prenotazioni, aggiornamenti e report mensile. Un canone solo, per ristoranti, studi, alberghi e centri benessere del Canton Ticino.">
+<title>Hai un sito, ma su Google escono prima gli altri | Wesite</title>
+<meta name="description" content="Hai un sito ma nessuno se ne occupa più. Ci pensiamo noi: sito, scheda Google, prenotazioni, aggiornamenti e report ogni mese. Un canone solo, per ristoranti, studi, alberghi e centri benessere del Canton Ticino.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://www.wesite.ch/">
 <meta name="theme-color" content="#1C1C2E">
@@ -18,15 +18,15 @@
 <meta property="og:locale" content="it_CH">
 <meta property="og:site_name" content="Wesite">
 <meta property="og:url" content="https://www.wesite.ch/">
-<meta property="og:title" content="La sua attività su internet, ci pensiamo noi | Wesite">
-<meta property="og:description" content="Sito, scheda Google, prenotazioni, aggiornamenti e report mensile. Un canone solo, per le attività del Canton Ticino.">
+<meta property="og:title" content="Hai un sito, ma su Google escono prima gli altri | Wesite">
+<meta property="og:description" content="Non è colpa del sito: è che nessuno se ne occupa. Ci pensiamo noi, con un canone al mese. Canton Ticino.">
 <meta property="og:image" content="https://www.wesite.ch/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Wesite — siti web in abbonamento per le attività del Canton Ticino">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="La sua attività su internet, ci pensiamo noi | Wesite">
-<meta name="twitter:description" content="Sito, scheda Google, prenotazioni, aggiornamenti e report mensile. Un canone solo, per le attività del Canton Ticino.">
+<meta name="twitter:title" content="Hai un sito, ma su Google escono prima gli altri | Wesite">
+<meta name="twitter:description" content="Non è colpa del sito: è che nessuno se ne occupa. Ci pensiamo noi, con un canone al mese. Canton Ticino.">
 <meta name="twitter:image" content="https://www.wesite.ch/og.png">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C1C2E'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23C084FC'/%3E%3C/svg%3E">
@@ -996,6 +996,19 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
 .iv--d .iv-op p b,.iv--d h2,.iv--d h3{color:#fff}
 .iv--d .eyebrow{color:#8E8EA6}
 
+/* --- schermata 2: tutto il senso in una pagina, per chi ha fretta --- */
+.pr{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(26px,4vw,64px)}
+.pr-c{position:relative;padding-top:26px;border-top:2px solid var(--violet)}
+.pr-c h3{font-size:clamp(21px,2.2vw,28px);line-height:1.12;letter-spacing:-.032em;font-weight:800;margin-bottom:14px}
+.pr-c p{font-size:16px;line-height:1.55;color:var(--muted);font-weight:400;max-width:34ch}
+.pr-c p b{color:var(--ink);font-weight:700}
+.pr-foot{margin-top:clamp(44px,7svh,82px);padding-top:clamp(30px,5svh,52px);border-top:1px solid var(--line);
+  display:flex;align-items:center;justify-content:space-between;gap:clamp(22px,4vw,54px);flex-wrap:wrap}
+.pr-foot p{font-size:clamp(17px,1.7vw,23px);line-height:1.45;letter-spacing:-.022em;font-weight:700;
+  color:var(--ink);max-width:30ch}
+.pr-foot p em{font-style:normal;color:var(--violet-txt)}
+@media (max-width:900px){ .pr{grid-template-columns:1fr;gap:30px} .pr-foot{flex-direction:column;align-items:stretch} }
+
 /* --- settori: righe che alternano, molta aria --- */
 .se{display:grid;gap:clamp(46px,8svh,96px)}
 .se-r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
@@ -1134,9 +1147,9 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
   .cp{grid-template-columns:1fr;gap:0}
   .cp-c--n{margin-top:44px}
   }
-@media (hover:none){ .iv-link{padding:14px 0;min-height:44px} }
+@media (hover:none){ .iv-link{padding:14px 0;min-height:44px} .pr-foot .btn{width:100%;justify-content:center;padding:17px 24px} }
 .rm .iv{padding:9svh var(--gut)}
-.rm .iv-op,.rm .se-r,.rm .me>div,.rm .cp>div,.rm .rp>div,.rm .me-n3,.rm .iv-end{opacity:1;transform:none}
+.rm .iv-op,.rm .se-r,.rm .pr-c,.rm .pr-foot,.rm .me>div,.rm .cp>div,.rm .rp>div,.rm .me-n3,.rm .iv-end{opacity:1;transform:none}
 
 /* ============================================================
    FOOTER
@@ -1255,6 +1268,35 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
 }
 
 /* ============================================================
+   AIUTI ALLO SCORRIMENTO — il telefono sembra cliccabile,
+   quindi lo dichiariamo esempio e suggeriamo cosa fare
+   ============================================================ */
+.s1-cap{
+  position:absolute;left:50%;margin-left:-140px;width:280px;text-align:center;
+  bottom:clamp(14px,3svh,34px);z-index:6;pointer-events:none;
+  font-size:12px;font-weight:600;letter-spacing:.19em;text-transform:uppercase;color:var(--muted2);
+}
+.s1-cap b{display:block;color:var(--violet-txt);letter-spacing:.19em;font-weight:700;margin-bottom:7px}
+
+.hint{
+  position:fixed;left:50%;margin-left:-120px;width:240px;bottom:clamp(20px,4svh,42px);z-index:75;
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  background:var(--ink);color:#fff;border-radius:999px;padding:14px 20px;
+  font-size:14px;font-weight:700;letter-spacing:-.01em;
+  opacity:0;transform:translateY(14px);pointer-events:none;
+  transition:opacity .6s var(--ease),transform .6s var(--ease);
+}
+.hint.on{opacity:1;transform:translateY(0)}
+.hint s{display:block;width:15px;height:15px;text-decoration:none;flex:none;
+  border-right:2.4px solid var(--violet);border-bottom:2.4px solid var(--violet);
+  transform:rotate(45deg) translate(-2px,-2px);animation:hintGiu 1.8s var(--ease) infinite}
+@keyframes hintGiu{0%,100%{transform:rotate(45deg) translate(-3px,-3px)}50%{transform:rotate(45deg) translate(1px,1px)}}
+body.on-dark .hint{background:#fff;color:var(--ink)}
+body.on-dark .hint s{border-color:var(--violet-txt)}
+@media (max-width:620px){ .hint{font-size:13px;padding:13px 18px;width:220px;margin-left:-110px} }
+.rm .hint{display:none}
+
+/* ============================================================
    prefers-reduced-motion
    ============================================================ */
 .rm .scene{height:auto!important}
@@ -1288,17 +1330,19 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
 </head>
 <body>
 <div class="wbar"></div>
+<div class="hint" data-hint aria-hidden="true">Scorri per continuare<s></s></div>
 <a class="skip" href="#fine">Vai all'anteprima gratis</a>
 
 <header class="nav">
   <a class="nav-brand" href="index.html" data-nav="0"><svg class="wmark" viewBox="0 0 26 22" aria-hidden="true"><rect x="0.9" y="0.9" width="24.2" height="20.2" rx="3.4" fill="#1C1C2E"/><path d="M0.9 6.4h24.2" stroke="#C084FC" stroke-width="3.1"/><text x="13" y="17.4" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="9.6" font-weight="800" letter-spacing="-.4" fill="#FFFFFF">we</text></svg><b><em>we</em>site</b></a>
   <nav class="nav-links" aria-label="Sezioni del sito">
+    <a class="nav-link" href="#pratica" data-goto>Cosa facciamo</a>
     <a class="nav-link" href="#settori" data-goto>Settori</a>
     <a class="nav-link" href="#metodo" data-goto>Come funziona</a>
     <a class="nav-link" href="#incluso" data-goto>Cosa &egrave; compreso</a>
     <a class="nav-link" href="#report" data-goto>La misura</a>
     <a class="nav-link" href="come-funziona.html">Domande</a>
-    <a class="nav-cta" href="#fine" data-navend>Guardi il suo sito</a>
+    <a class="nav-cta" href="anteprima.html" data-navend>Chiedi l'anteprima</a>
   </nav>
 </header>
 
@@ -1320,13 +1364,13 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
     <div class="hero">
       <span class="eyebrow hero-eb" data-h0eb>Web &amp; marketing &middot; Canton Ticino</span>
       <h1 class="hero-h nodot">
-        <span class="ln"><span class="m"><span class="w">La</span></span> <span class="m"><span class="w">sua</span></span> <span class="m"><span class="w">attivit&agrave;</span></span> <span class="m"><span class="w">su</span></span> <span class="m"><span class="w">internet<i class="hero-pt" data-pt></i></span></span></span>
-        <span class="ln"><span class="m"><span class="w"><span class="blue">Ci</span></span></span> <span class="m"><span class="w"><span class="blue">pensiamo</span></span></span> <span class="m"><span class="w"><span class="blue">noi</span>.</span></span></span>
+        <span class="ln"><span class="m"><span class="w">Hai</span></span> <span class="m"><span class="w">un</span></span> <span class="m"><span class="w">sito<i class="hero-pt" data-pt></i></span></span></span>
+        <span class="ln"><span class="m"><span class="w">Ma</span></span> <span class="m"><span class="w">su</span></span> <span class="m"><span class="w">Google</span></span> <span class="m"><span class="w">escono</span></span> <span class="m"><span class="w"><span class="blue">prima</span></span></span> <span class="m"><span class="w"><span class="blue">gli</span></span></span> <span class="m"><span class="w"><span class="blue">altri</span>.</span></span></span>
       </h1>
-      <p class="hero-sub" data-h0sub>Facciamo in modo che <b>la trovino</b> e che <b>la scelgano</b>: sito, scheda Google, prenotazioni, aggiornamenti e un report ogni mese.<br>Un canone solo, per ristoranti, studi professionali, alberghi e centri benessere del Canton Ticino.</p>
+      <p class="hero-sub" data-h0sub>Non &egrave; colpa del sito. &Egrave; che dopo averlo fatto, <b>nessuno se ne &egrave; pi&ugrave; occupato</b>.<br>Ce ne occupiamo noi: ogni mese, tutto compreso. E il sito te lo facciamo vedere finito, prima che tu decida.</p>
       <div class="hero-cta">
-        <a class="cta" href="#fine" data-h0btn data-navend>
-          Guardi il suo sito
+        <a class="cta" href="anteprima.html" data-h0btn>
+          Chiedi la tua anteprima gratis
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="M12 5l7 7-7 7"/></svg>
         </a>
         <a class="hero-link" href="#scena-1" data-h0btn data-nav="1">
@@ -1336,6 +1380,34 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
       </div>
     </div>
     <div class="hero-cue" data-cue><s></s><i></i></div>
+  </div>
+</section>
+
+
+<section class="iv iv--w" id="pratica" aria-labelledby="pratica-t">
+  <div class="iv-in">
+    <div class="iv-op">
+      <span class="eyebrow eyebrow--v">In pratica</span>
+      <h2 id="pratica-t">Che cosa facciamo, in tre righe</h2>
+    </div>
+    <div class="pr">
+      <div class="pr-c">
+        <h3 class="nodot">Ti facciamo trovare</h3>
+        <p>Quando qualcuno cerca <b>&laquo;ristorante Lugano&raquo;</b> alle otto di sera, tu devi essere fra i primi. Ci pensiamo noi: sito veloce, scheda Google a posto, orari giusti.</p>
+      </div>
+      <div class="pr-c">
+        <h3 class="nodot">Ti facciamo scegliere</h3>
+        <p>Trovarti non basta: deve venire da te e non dal locale accanto. Menu leggibile, foto vere, <b>tavolo prenotato in tre tocchi</b>, anche di notte.</p>
+      </div>
+      <div class="pr-c">
+        <h3 class="nodot">Ti diciamo quanti ne arrivano</h3>
+        <p>Ogni mese un foglio solo: <b>quanti ti hanno trovato, quanti hanno chiamato, quanti hanno prenotato</b>. Se scendono, te lo diciamo noi.</p>
+      </div>
+    </div>
+    <div class="pr-foot">
+      <p>Un canone al mese, <em>nessun anticipo</em>. E il sito lo vedi finito prima di decidere.</p>
+      <a class="btn" href="anteprima.html">Chiedi la tua anteprima gratis <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="M12 5l7 7-7 7"/></svg></a>
+    </div>
   </div>
 </section>
 
@@ -1433,8 +1505,10 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
       </div>
     </div>
 
+    <p class="s1-cap" data-s1cap><b>Esempio</b>Scorri per continuare</p>
+
     <div class="s1-overlay">
-      <h2 class="s1-q t-h2 balance nodot" data-q1>Se una persona La cerca, La trova?</h2>
+      <h2 class="s1-q t-h2 balance nodot" data-q1>Se una persona ti cerca, ti trova?</h2>
       <p class="s1-q t-h1" data-q2>Con noi s&igrave;</p>
     </div>
   </div>
@@ -1446,14 +1520,14 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
     <div class="iv-op">
       <span class="eyebrow eyebrow--v">Per chi lavoriamo</span>
       <h2 id="settori-t">Non costruiamo il sito di un ristorante come quello di uno studio legale</h2>
-      <p>Chi cerca un tavolo per stasera e chi cerca un avvocato si comportano in modo opposto. <b>Costruiamo il suo sito su come si comporta chi cerca lei.</b></p>
+      <p>Chi cerca un tavolo per stasera e chi cerca un avvocato si comportano in modo opposto. <b>Costruiamo il tuo sito su come si comporta chi cerca te.</b></p>
     </div>
     <div class="se" data-se>
         <div class="se-r">
           <div class="se-t">
             <span class="se-n">01</span>
             <h3 class="nodot">Ristoranti, grotti e bar</h3>
-            <p>I suoi clienti La cercano in piedi, con una mano sola, mentre decidono dove andare a cena.</p>
+            <p>I tuoi clienti ti cercano in piedi, con una mano sola, mentre decidono dove andare a cena.</p>
             <ul class="se-l"><li>Il menu in pagina, non in un PDF</li><li>Prenotazioni senza commissione per coperto</li><li>Orari allineati alla scheda Google</li></ul>
           </div>
           <div class="sc">
@@ -1482,7 +1556,7 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
           <div class="se-t">
             <span class="se-n">03</span>
             <h3 class="nodot">Turismo e ospitalit&agrave;</h3>
-            <p>La scoprono su un portale, poi cercano il suo nome su Google. L&igrave; si gioca la commissione.</p>
+            <p>Ti scoprono su un portale, poi cercano il tuo nome su Google. L&igrave; si gioca la commissione.</p>
             <ul class="se-l"><li>Richiesta con le date, diretta</li><li>Italiano, tedesco e inglese</li><li>Fotografie grandi, veloci anche in 4G</li></ul>
           </div>
           <div class="sc">
@@ -1499,7 +1573,7 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
           <div class="se-t">
             <span class="se-n">04</span>
             <h3 class="nodot">Wellness e beauty</h3>
-            <p>I clienti chiamano per prenotare proprio mentre lei ha le mani occupate.</p>
+            <p>I clienti chiamano per prenotare proprio mentre tu hai le mani occupate.</p>
             <ul class="se-l"><li>Appuntamenti anche di notte</li><li>Il listino in chiaro</li><li>Instagram collegato all'agenda</li></ul>
           </div>
           <div class="sc">
@@ -1535,21 +1609,21 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
   <div class="iv-in">
     <div class="iv-op">
       <span class="eyebrow eyebrow--v">Come si comincia</span>
-      <h2 id="metodo-t">Costruiamo il suo sito prima che lei ci dica di s&igrave;</h2>
-      <p>Lo vede finito, lo prova sul telefono, e solo dopo decide. Nessun preventivo al buio, nessun acconto per vedere un disegno.</p>
+      <h2 id="metodo-t">Costruiamo il tuo sito prima che tu ci dica di s&igrave;</h2>
+      <p>Lo vedi finito, lo provi sul telefono, e solo dopo decidi. Nessun preventivo al buio, nessun acconto per vedere un disegno.</p>
     </div>
     <div class="me">
       <div>
         <span class="me-n" aria-hidden="true">01</span>
         <span class="me-d">Giorno zero</span>
-        <h3 class="nodot">Le prepariamo l'anteprima</h3>
-        <p>Guardiamo la sua attivit&agrave;, cosa dicono di lei su Google, cosa fanno i concorrenti della zona. Poi costruiamo un sito vero.</p>
+        <h3 class="nodot">Ti prepariamo l'anteprima</h3>
+        <p>Guardiamo la tua attivit&agrave;, cosa dicono di te su Google, cosa fanno i concorrenti della zona. Poi costruiamo un sito vero.</p>
       </div>
       <div>
         <span class="me-n" aria-hidden="true">02</span>
         <span class="me-d">Primo incontro</span>
-        <h3 class="nodot">La guarda e decide</h3>
-        <p>Ci vediamo di persona, in Ticino, dove lavora lei. Se non convince ci salutiamo, e non ci deve nulla.</p>
+        <h3 class="nodot">Lo guardi e decidi</h3>
+        <p>Ci vediamo di persona, in Ticino, dove lavori tu. Se non convince ci salutiamo, e non ci devi nulla.</p>
       </div>
       <div>
         <span class="me-n" aria-hidden="true">03</span>
@@ -1561,7 +1635,7 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
     <div class="me-n3">
       <div><b>5</b><span>giorni lavorativi dalla firma alla pubblicazione</span></div>
       <div><b>4</b><span>settori, un solo cantone</span></div>
-      <div><b><em>0</em></b><span>franchi per vedere l'anteprima del suo sito</span></div>
+      <div><b><em>0</em></b><span>franchi per vedere l'anteprima del tuo sito</span></div>
     </div>
     <div class="iv-end"><a class="iv-link" href="come-funziona.html">Il metodo per esteso <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="M12 5l7 7-7 7"/></svg></a></div>
   </div>
@@ -1574,7 +1648,7 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
   <div class="stage stage--3">
     <div class="s3-head">
       <span class="eyebrow">Il momento della scelta</span>
-      <h2 class="s3-title balance nodot">Non basta che La trovino. Devono anche sceglierla</h2>
+      <h2 class="s3-title balance nodot">Non basta che ti trovino. Devono anche sceglierti</h2>
     </div>
 
     <div class="s3-body">
@@ -1651,16 +1725,16 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
     <div class="iv-op">
       <span class="eyebrow">Trasparenza</span>
       <h2 id="incluso-t" class="nodot">Sei lavori ogni mese, una fattura sola</h2>
-      <p>Sito, hosting, aggiornamenti, manutenzione, scheda Google e report. Le agenzie chiedono migliaia di franchi <b>prima</b> di mostrarle il risultato: noi glielo mostriamo per primo.</p>
+      <p>Sito, hosting, aggiornamenti, manutenzione, scheda Google e report. Le agenzie chiedono migliaia di franchi <b>prima</b> di mostrarti il risultato: noi te lo mostriamo per primo.</p>
     </div>
     <div class="cp">
       <div>
         <span class="cp-t">Compreso nel canone</span>
-        <ul class="cp-c"><li><b>Il sito</b><p>Progettazione, testi, costruzione e messa online sul suo dominio.</p></li><li><b>Hosting e sicurezza</b><p>Spazio, certificato, backup e controlli. Nulla da comprare a parte.</p></li><li><b>Aggiornamenti dei contenuti</b><p>Orari, prezzi, menu, fotografie. Senza fatture a sorpresa.</p></li><li><b>Manutenzione tecnica</b><p>Se qualcosa si rompe lo sistemiamo noi, lo stesso giorno.</p></li><li><b>Scheda Google Business</b><p>Impostata e tenuta allineata al sito.</p></li><li><b>Report mensile</b><p>Una pagina: visite, chiamate, prenotazioni.</p></li></ul>
+        <ul class="cp-c"><li><b>Il sito</b><p>Progettazione, testi, costruzione e messa online sul tuo dominio.</p></li><li><b>Hosting e sicurezza</b><p>Spazio, certificato, backup e controlli. Nulla da comprare a parte.</p></li><li><b>Aggiornamenti dei contenuti</b><p>Orari, prezzi, menu, fotografie. Senza fatture a sorpresa.</p></li><li><b>Manutenzione tecnica</b><p>Se qualcosa si rompe lo sistemiamo noi, lo stesso giorno.</p></li><li><b>Scheda Google Business</b><p>Impostata e tenuta allineata al sito.</p></li><li><b>Report mensile</b><p>Una pagina: visite, chiamate, prenotazioni.</p></li></ul>
       </div>
       <div class="cp-c--n">
         <span class="cp-t cp-t--n">A parte, e lo diciamo prima</span>
-        <ul class="cp-c"><li><b>Fotografie professionali</b><p>Partiamo con le sue. Se serve, le diciamo chi le fa.</p></li><li><b>Pubblicit&agrave; a pagamento</b><p>Un budget a parte, deciso insieme.</p></li><li><b>Nome a dominio</b><p>Poche decine di franchi l'anno, intestato a lei.</p></li></ul>
+        <ul class="cp-c"><li><b>Fotografie professionali</b><p>Partiamo dalle tue. Se serve, ti diciamo chi le fa.</p></li><li><b>Pubblicit&agrave; a pagamento</b><p>Un budget a parte, deciso insieme.</p></li><li><b>Nome a dominio</b><p>Poche decine di franchi l'anno, intestato a te.</p></li></ul>
       </div>
     </div>
     <div class="iv-end"><a class="iv-link" href="come-funziona.html">Come funziona, per esteso <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="M12 5l7 7-7 7"/></svg></a></div>
@@ -1674,11 +1748,11 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
   <div class="stage stage--4">
     <div class="s4-head">
       <span class="eyebrow">Ventiquattro ore</span>
-      <h2 class="s4-title t-h3 balance">Le persone non La cercano solo quando lei &egrave; aperto</h2>
+      <h2 class="s4-title t-h3 balance">Le persone non ti cercano solo quando sei aperto</h2>
     </div>
 
     <div class="s4-meta">
-      <div class="s4-legend"><span>Sopra &middot; la sua giornata</span><b>Sotto &middot; il sito</b></div>
+      <div class="s4-legend"><span>Sopra &middot; la tua giornata</span><b>Sotto &middot; il sito</b></div>
       <div class="s4-hud"><span class="s4-count" data-count>0</span><span class="s4-lab">prenotazioni &middot; 24 ore</span></div>
     </div>
 
@@ -1729,13 +1803,13 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
   <div class="iv-in">
     <div class="iv-op">
       <span class="eyebrow eyebrow--v">Il report mensile</span>
-      <h2 id="report-t">Ogni mese le diciamo quanti clienti sono arrivati dal web</h2>
-      <p>Non promettiamo un numero. Le promettiamo <b>di contarlo</b>.</p>
+      <h2 id="report-t">Ogni mese ti diciamo quanti clienti sono arrivati dal web</h2>
+      <p>Non promettiamo un numero. Ti promettiamo <b>di contarlo</b>.</p>
     </div>
     <div class="rp">
       <div class="rp-t">
         <h3 class="nodot">Tre numeri, nessuna presentazione</h3>
-        <p>Niente cruscotti da imparare, niente relazioni di venti pagine. Se i numeri scendono glielo diciamo noi, prima che se ne accorga lei.</p>
+        <p>Niente cruscotti da imparare, niente relazioni di venti pagine. Se i numeri scendono te lo diciamo noi, prima che te ne accorga tu.</p>
       </div>
       <div class="rp-c">
         <div class="rp-h"><b>Grotto San Rocco</b><span>Giugno</span></div>
@@ -1761,9 +1835,9 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
       </div>
       <div class="s5-copy">
         <span class="eyebrow" data-eb5>Il territorio</span>
-        <h2 class="t-h2 balance" data-close>Il prossimo punto sulla mappa pu&ograve; essere il suo</h2>
-        <a class="cta" href="#" data-cta>
-          Guardi il suo sito
+        <h2 class="t-h2 balance" data-close>Il prossimo punto sulla mappa pu&ograve; essere il tuo</h2>
+        <a class="cta" href="anteprima.html" data-cta>
+          Chiedi l'anteprima
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="M12 5l7 7-7 7"/></svg>
         </a>
         <p class="s5-tally" data-tally><b data-tallynum>0</b><span>attivit&agrave; ticinesi che oggi si fanno trovare</span></p>
@@ -1782,8 +1856,8 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
       <div class="foot-brand">
         <svg class="wmark" viewBox="0 0 26 22" aria-hidden="true"><rect x="0.9" y="0.9" width="24.2" height="20.2" rx="3.4" fill="#FFFFFF"/><path d="M0.9 6.4h24.2" stroke="#C084FC" stroke-width="3.1"/><text x="13" y="17.4" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="9.6" font-weight="800" letter-spacing="-.4" fill="#1C1C2E">we</text></svg><b><em>we</em>site</b>
         <p>Sito, scheda Google, prenotazioni, aggiornamenti e report mensile. Un canone solo, per le attivit&agrave; del Canton Ticino.</p>
-        <a class="foot-cta" href="#fine">
-          Guardi il suo sito
+        <a class="foot-cta" href="anteprima.html">
+          Chiedi l'anteprima
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="M12 5l7 7-7 7"/></svg>
         </a>
       </div>
@@ -2567,7 +2641,7 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
 
   (function intervalliIn() {
     $$('.iv').forEach(function (sez) {
-      var blocchi = $$('.iv-op, .se-r, .me > div, .cp > div, .rp > div, .me-n3, .iv-end', sez);
+      var blocchi = $$('.iv-op, .se-r, .pr-c, .pr-foot, .me > div, .cp > div, .rp > div, .me-n3, .iv-end', sez);
       if (!blocchi.length) return;
       gsap.set(blocchi, { y: 34, opacity: 0 });
       ScrollTrigger.create({
@@ -2587,6 +2661,44 @@ body.on-dark .dots span{background:#1C1C2E;color:#fff;box-shadow:0 6px 20px rgba
       onEnter: function () {
         gsap.to(blocchi, { y: 0, opacity: 1, ease: EASE, duration: 0.9, stagger: 0.09 });
       }
+    });
+  })();
+
+  /* Chi non conosce lo scrollytelling resta fermo e prova a cliccare.
+     Dopo tre secondi di immobilita' dentro una scena suggeriamo cosa fare. */
+  (function suggerimento() {
+    var box = $('[data-hint]');
+    if (!box) return;
+    var t = null, dentro = false, mostrato = 0;
+
+    function nascondi() { box.classList.remove('on'); }
+    function programma() {
+      clearTimeout(t);
+      nascondi();
+      if (!dentro || mostrato > 6) return;
+      t = setTimeout(function () {
+        if (!dentro) return;
+        mostrato++;
+        box.classList.add('on');
+        setTimeout(nascondi, 4200);
+      }, 3000);
+    }
+
+    ['sc1', 'sc2', 'sc3', 'sc4', 'sc5'].forEach(function (id) {
+      var st = ScrollTrigger.getById(id);
+      if (!st) return;
+      st.vars.onToggleExtra = null;
+    });
+
+    ScrollTrigger.create({
+      trigger: '#scena-1', start: 'top top',
+      endTrigger: '#scena-5', end: 'bottom bottom',
+      onToggle: function (s) { dentro = s.isActive; programma(); }
+    });
+
+    window.addEventListener('scroll', programma, { passive: true });
+    ['pointerdown', 'keydown', 'touchstart'].forEach(function (e) {
+      window.addEventListener(e, programma, { passive: true });
     });
   })();
 
